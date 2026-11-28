@@ -131,7 +131,7 @@
     <text x="624" y="628" class="path">invoice.js · TICKET</text>
     <text x="624" y="651">computeInvoiceFigures()</text>
     <text x="624" y="671">render()</text>
-    <text x="624" y="687" class="small">Separate math; uses config.js</text>
+    <text x="624" y="687" class="small">Uses checkout pricing totals</text>
   </g>
   <g data-source="config.js">
     <rect x="24" y="574" width="310" height="72" rx="10" class="card"/>
@@ -198,5 +198,5 @@
   <text x="201" y="779" class="small">Ticket: invoice.js</text>
   <rect x="350" y="767" width="16" height="14" rx="3" class="optional"/>
   <text x="374" y="779" class="small">tax.js: optional ticket scope</text>
-  <text x="616" y="779" class="small">Current invoice does not call pricing.js or tax.js. No behavior changed.</text>
+  <text x="616" y="779" class="small">Invoice uses pricing.js, which calls coupons.js and tax.js.</text>
 </svg>
